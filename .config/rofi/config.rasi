@@ -1,0 +1,99 @@
+/**
+ * Minimal & Cute Rofi Theme
+ */
+
+configuration {
+    font: "Noto Sans 11";
+    show-icons: true;
+    drun-display-format: "{name}";
+    display-drun: "󰀻 ";
+    display-run: " ";
+    display-window: " ";
+    display-network: "󰤨 ";
+    display-bluetooth: "󰂯 ";
+    hover-select: true;
+    me-select-entry: "";
+    me-accept-entry: "MousePrimary";
+}
+
+* {
+    bg: #1e1e1e;
+    bg-alt: #363636;
+    fg: #ffffff;
+    fg-alt: #a0a0a0;
+    
+    background-color: transparent;
+    text-color: @fg;
+    margin: 0;
+    padding: 0;
+    spacing: 0;
+}
+
+window {
+    width: 350px;
+    background-color: @bg;
+    border-radius: 12px;
+    border: 2px;
+    border-color: #3d3d3d;
+    padding: 10px;
+}
+
+mainbox {
+    background-color: transparent;
+    children: [inputbar, listview];
+}
+
+inputbar {
+    background-color: @bg-alt;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin: 0 0 10px 0;
+    children: [prompt, entry];
+}
+
+prompt {
+    text-color: @fg;
+    margin: 0 10px 0 0;
+}
+
+entry {
+    background-color: transparent;
+    text-color: @fg;
+    placeholder: "Search...";
+    placeholder-color: @fg-alt;
+}
+
+listview {
+    background-color: transparent;
+    columns: 1;
+    lines: 6;
+    cycle: true;
+    dynamic: true;
+    scrollbar: false;
+    require-input: true;
+    fixed-height: false;
+}
+
+element {
+    background-color: transparent;
+    text-color: @fg;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+element selected {
+    background-color: @bg-alt;
+    text-color: @fg;
+}
+
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+    vertical-align: 0.5;
+}
+
+element-icon {
+    background-color: transparent;
+    size: 24px;
+    margin: 0 10px 0 0;
+}
